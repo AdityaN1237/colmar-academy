@@ -1,0 +1,312 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", Arial, sans-serif;
+  color: #4a4a4a;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 2rem;
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #2d2d2d;
+}
+
+header .logo img {
+  height: 40px;
+  margin-right: 10px;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+header nav a {
+  text-decoration: none;
+  color: #4a4a4a;
+  font-weight: 600;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  background: #f5f5f5;
+}
+
+.hero img {
+  width: 60%;
+  height: auto;
+}
+
+.hero-text {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem;
+  text-align: center;
+
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #2d2d2d;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-text .btn {
+  background: #4a4a4a;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* Info Section */
+.info {
+  display: flex;
+  padding: 3rem 2rem;
+  gap: 2rem;
+}
+
+.info-main {
+  flex: 2;
+}
+
+.info-main img {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.info-main h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.info-main p {
+  margin-bottom: 1rem;
+}
+
+.info-main .author {
+  font-style: italic;
+  color: #777;
+}
+
+.info-cards {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.info-cards .card {
+  display: flex;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+}
+
+.info-cards img {
+  width: 200px;
+  object-fit: cover;
+}
+
+.info-cards div {
+  padding: 1rem;
+}
+
+/* ===== Courses Section ===== */
+.courses {
+  background: #f5f5f5;
+  padding: 3rem 2rem;
+}
+
+.courses h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.course {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.course:hover {
+  transform: translateY(-5px);
+}
+
+.course img {
+  width: 100%;
+  height: 180px;
+  /* fixes uneven image heights */
+  object-fit: cover;
+  display: block;
+}
+
+.course h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 1rem;
+}
+
+.course p {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 0 1rem 1rem;
+  line-height: 1.4;
+}
+
+
+/* Thesis */
+.thesis {
+  padding: 3rem 2rem;
+}
+
+.thesis h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.thesis-content {
+  display: flex;
+  gap: 2rem;
+}
+
+.video-section {
+  flex: 2;
+}
+
+.video-section video {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.thesis-cards {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.thesis-cards .card {
+  display: flex;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+}
+
+.thesis-cards img {
+  width: 200px;
+  object-fit: cover;
+}
+
+.thesis-cards div {
+  padding: 1rem;
+}
+
+/* Footer */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2d2d2d;
+  color: #fff;
+  padding: 1rem 2rem;
+  font-size: 0.9rem;
+}
+
+footer nav a {
+  color: #fff;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero img,
+  .hero-text {
+    width: 100%;
+  }
+
+  .info {
+    flex-direction: column;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .thesis-content {
+    flex-direction: column;
+  }
+
+  header nav ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    right: 0;
+    top: 60px;
+    width: 200px;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 1rem;
+  }
+
+  header nav ul.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+  }
+}
